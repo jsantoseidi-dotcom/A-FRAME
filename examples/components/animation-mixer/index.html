@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>animation-mixer · Laboratório A-Frame</title>
+  <script src="https://aframe.io/releases/1.7.1/aframe.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/c-frame/aframe-extras@7.7.0/dist/aframe-extras.min.js"></script>
+  <style>
+    body { margin:0; font:16px/1.5 system-ui,sans-serif; background:#101827; color:#f4f7fb }
+    main { width:min(900px,92vw); margin:2rem auto }
+    a { color:#65d5d0 }
+    .scene { height:480px; border-radius:14px; overflow:hidden; background:#080d16 }
+  </style>
+</head>
+<body>
+<main>
+  <p><a href="../../index.html">← Voltar ao laboratório</a></p>
+  <h1>animation-mixer</h1>
+  <p>Reproduz um clip de animação incluído num modelo glTF/GLB. O modelo de demonstração é o RobotExpressive do repositório oficial three.js.</p>
+  <div class="scene">
+    <a-scene embedded vr-mode-ui="enabled: true">
+      <a-entity gltf-model="https://threejs.org/examples/models/gltf/RobotExpressive/RobotExpressive.glb"
+                animation-mixer="clip: Idle; loop: repeat"
+                position="0 0 -3" scale="0.65 0.65 0.65"></a-entity>
+      <a-plane rotation="-90 0 0" width="12" height="12" color="#27364b"></a-plane>
+      <a-sky color="#101827"></a-sky>
+      <a-entity camera look-controls wasd-controls position="0 1.6 1"></a-entity>
+    </a-scene>
+  </div>
+  <p>Se o modelo não aparecer, confirma a ligação externa ao ficheiro GLB e a consola do browser. A animação depende de o modelo conter um clip chamado <code>Idle</code>.</p>
+  <p><strong>Estado:</strong> demonstração criada; validação manual pendente.</p>
+</main>
+</body>
+</html>
