@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>text-geometry · alternativa moderna</title>
+  <script src="https://aframe.io/releases/1.7.1/aframe.min.js"></script>
+  <script src="https://unpkg.com/aframe-troika-text@0.14.0/dist/aframe-troika-text.min.js"></script>
+  <style>
+    body{margin:0;font:16px/1.5 system-ui,sans-serif;background:#101827;color:#f4f7fb}
+    main{width:min(900px,92vw);margin:2rem auto}
+    a{color:#65d5d0}
+    .scene{height:430px;border-radius:14px;overflow:hidden;background:#080d16}
+  </style>
+</head>
+<body>
+<main>
+  <p><a href="../../index.html">← Voltar ao laboratório</a></p>
+  <h1>Texto 3D — alternativa Troika</h1>
+  <p>Esta página não instala o pacote histórico <code>aframe-text-geometry-component</code>. Demonstra <code>aframe-troika-text</code>, alternativa comunitária para texto 3D com renderização SDF.</p>
+  <div class="scene">
+    <a-scene embedded vr-mode-ui="enabled: true">
+      <a-troika-text value="Texto 3D" position="-1.7 1.2 -3" font-size="0.55" color="#65d5d0" anchor="center"></a-troika-text>
+      <a-troika-text value="A-Frame + Troika" position="-1.7 0.45 -3" font-size="0.24" color="#ffffff" max-width="3.5"></a-troika-text>
+      <a-plane position="0 0 -3" rotation="-90 0 0" width="8" height="8" color="#26364c"></a-plane>
+      <a-sky color="#101827"></a-sky>
+      <a-entity camera look-controls wasd-controls position="0 1.6 0"></a-entity>
+    </a-scene>
+  </div>
+  <p><strong>Dependências:</strong> A-Frame 1.7.1 e aframe-troika-text 0.14.0. O componente carrega troika-three-text como dependência npm transitiva; para a instalação por CDN usa-se o bundle distribuído pelo pacote.</p>
+  <p><strong>Estado:</strong> demonstração criada; validação manual pendente. Não confundir com geometria extrudida do pacote histórico.</p>
+</main>
+</body>
+</html>
