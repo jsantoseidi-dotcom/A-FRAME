@@ -117,3 +117,8 @@ A lista é um inventário fiel da fonte histórica consultada. Não inclui autom
 ## Diretório comunitário atualizado
 
 Para além deste arquivo histórico, existe um [Component Directory mantido pela comunidade](https://github.com/c-frame/aframewiki/blob/gh-pages/en/pages/component-directory.md), que se apresenta como alternativa moderna ao Registry desatualizado. Deve ser consultado numa segunda fase para identificar forks mantidos, substituições e componentes mais recentes. O objetivo deste repositório continua a ser documentar também os identificadores históricos pedidos, assinalando claramente os que foram substituídos ou deixaram de funcionar.
+
+
+### Nota de análise — `audio-analyser`
+
+O pacote histórico `aframe-audioanalyser-component` surge em índices npm secundários na versão 6.1.0, com licença MIT e sem manutenção recente. A documentação arquivada que foi possível consultar corresponde a outras versões (3.0.x e exemplos de instalação 5.4.0), pelo que não foi possível confirmar com rigor o bundle browser e a compatibilidade da 6.1.0 com A-Frame 1.8.0. O Component Directory comunitário indica manutenção desconhecida e compatibilidade histórica com 1.2.0. Não foi criada uma demonstração executável nem fixado um URL CDN. Alternativas: componente nativo [sound](https://aframe.io/docs/1.8.0/components/sound.html) para reprodução posicional e API [Web Audio AnalyserNode](https://developer.mozilla.org/en-US/docs/Web/API/AnalyserNode) para análise espectral; não são substituições drop-in. Ver [análise local](./components/audio-analyser/README.md).
