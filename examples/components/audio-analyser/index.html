@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>audio-analyser · Análise do componente</title>
+  <style>
+    body{margin:0;padding:2rem 1rem;font:16px/1.6 system-ui,sans-serif;background:#101827;color:#f4f7fb}
+    main{max-width:760px;margin:auto}a{color:#65d5d0}
+    .notice{padding:1rem;border:1px solid #a77c36;border-radius:12px;background:#302719}
+    code{color:#b9f0eb}
+  </style>
+</head>
+<body>
+<main>
+  <p><a href="../../index.html">← Voltar ao laboratório</a></p>
+  <h1>audio-analyser</h1>
+  <div class="notice">
+    <strong>Sem demonstração executável nesta revisão.</strong>
+    O pacote histórico está abandonado e a documentação acessível apresenta divergências entre versões. Não foi possível confirmar uma combinação atual de versão, ficheiro CDN e compatibilidade com A-Frame 1.8.0 nas fontes primárias consultadas.
+  </div>
+  <h2>O que fazia</h2>
+  <p>O componente histórico expõe dados de Web Audio, incluindo níveis de frequência, volume e waveform, através de um <code>AnalyserNode</code>. A documentação arquivada descreve ainda deteção de batida e eventos de inicialização.</p>
+  <h2>Alternativa suportada</h2>
+  <p>Para reprodução posicional de áudio, o A-Frame 1.8.0 disponibiliza o componente nativo <a href="https://aframe.io/docs/1.8.0/components/sound.html">sound</a>. Para análise espectral, usar diretamente a API Web Audio (<code>AudioContext</code> e <code>AnalyserNode</code>) com gestão explícita do ciclo de vida e do consentimento/interação do utilizador. Isto não é uma substituição drop-in da API histórica.</p>
+  <p>Não é carregado qualquer pacote de terceiros nesta página. Consulte o README para os motivos e referências.</p>
+</main>
+</body>
+</html>
