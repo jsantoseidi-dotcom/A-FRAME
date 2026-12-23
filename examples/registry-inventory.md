@@ -67,6 +67,13 @@ Fonte: [aframevr/aframe-registry — registry.yml](https://github.com/aframevr/a
 | Incompatível / indisponível | Não foi possível executar com a configuração documentada ou a dependência deixou de estar disponível. |
 | Substituído por funcionalidade nativa | A-Frame atual já oferece a funcionalidade ou existe uma alternativa mantida; não equivale a validar o pacote histórico. |
 
+## Análises adicionais desta revisão
+
+| Entrada histórica | Resultado | Fundamentação |
+|---|---|---|
+| `super-hands` | Demonstração criada em [components/super-hands](./components/super-hands/); validação manual pendente | `super-hands@3.0.6`, MIT; configuração documentada para A-Frame 1.5+ com remoção do registo nativo `grabbable`; exemplo fixado em A-Frame 1.6.0. |
+| `aframe-alongpath-component` (`alongpath`) | Analisado; sem demonstração atual | `1.0.5`, GPL-3.0, publicação antiga; manifesto publicado declara `aframe: ^0.5.0` e depende de `aframe-curve-component`. A API antiga está documentada, mas não há compatibilidade declarada com A-Frame 1.8.0. |
+
 ## Componentes com documentação neste repositório
 
 | Componente | Exemplo | Estado |
@@ -74,6 +81,7 @@ Fonte: [aframevr/aframe-registry — registry.yml](https://github.com/aframevr/a
 | `event-set` | [Demonstração](./components/event-set/) | Implementado; validação manual pendente |
 | `particle-system` | [Demonstração](./components/particle-system/) | Implementado; validação manual pendente |
 | `environment` | [Demonstração](./components/environment/) | Implementado; validação manual pendente |
+| `super-hands` | [Demonstração](./components/super-hands/) | Implementado; validação manual pendente |
 | `ocean` | [Demonstração](./components/ocean/) | Implementado; validação manual pendente |\n| `physics-system` | [Demonstração](./components/physics-system/) | Implementado; validação manual pendente |
 | `animation-mixer` | [Demonstração](./components/animation-mixer/) | Implementado; validação manual pendente |
 
