@@ -130,3 +130,8 @@ Para além deste arquivo histórico, existe um [Component Directory mantido pela
 ### Nota de análise — `audio-analyser`
 
 O pacote histórico `aframe-audioanalyser-component` surge em índices npm secundários na versão 6.1.0, com licença MIT e sem manutenção recente. A documentação arquivada que foi possível consultar corresponde a outras versões (3.0.x e exemplos de instalação 5.4.0), pelo que não foi possível confirmar com rigor o bundle browser e a compatibilidade da 6.1.0 com A-Frame 1.8.0. O Component Directory comunitário indica manutenção desconhecida e compatibilidade histórica com 1.2.0. Não foi criada uma demonstração executável nem fixado um URL CDN. Alternativas: componente nativo [sound](https://aframe.io/docs/1.8.0/components/sound.html) para reprodução posicional e API [Web Audio AnalyserNode](https://developer.mozilla.org/en-US/docs/Web/API/AnalyserNode) para análise espectral; não são substituições drop-in. Ver [análise local](./components/audio-analyser/README.md).
+
+
+### Nota de análise — `aabb-collider`
+
+Foi acrescentado um exemplo isolado de `aframe-aabb-collider-component@3.2.2`, com licença MIT indicada na distribuição jsDelivr. A API usada documenta as propriedades `objects`, `debug` e `interval`, e os eventos `hitstart` e `hitend`. O diretório comunitário classifica o componente como mantido e indica confirmação com A-Frame 1.8.0. O HTML desta demonstração usa A-Frame 1.8.0 e CDN versionado; implementação publicada, validação em browser ainda pendente. Ver [README do exemplo](./components/aabb-collider/README.md).
